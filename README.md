@@ -1,5 +1,7 @@
 # 纸岸巡回书市 · 销售分析
-一题，四个目录。发题只取 brief/需求.md 和 inputs（market.json、字段.md）。参考与验收端另取 reference 和 rubric。来源及授权范围见 授权.md。本题按投标披露的 AI 原创方式制作，未使用真人委托或真人从业者履历作为来源。
+一题，四个目录。发题只取 brief/需求.md 和 inputs（market.json、字段.md）。参考与验收端另取 reference 和 rubric。来源及授权范围见 授权.md。
+
+巡回书市撤展后，选品人员按销售日评估书目，财务按退款日核对流水。以 A01 为例，先把 10 元优惠分给两行，再退回第二行并重放同一笔退款，核对瀑布图、账行和导出是否都保留 54 元净销售。
 
 ## 两分钟核账
 完整解压，进入 reference，用 Node.js 22 执行 node serve.mjs，在 Chromium 打开 终端打印的本机地址（默认端口 4176） 。无需安装、编译、外网、密钥或数据库。端口占用可用 node serve.mjs 4177，按终端地址访问。Ctrl+C 停止。也可双击 reference/index.html 使用随包快照。变更输入请走服务模式。node check.cjs 可复测计算。构建、操作与复现说明见 reference/设计记录.md 和下表。
