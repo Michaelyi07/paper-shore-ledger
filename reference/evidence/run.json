@@ -1,0 +1,142 @@
+{
+  "started": "2026-12-28T21:16:48.874657+08:00",
+  "node": "v22.23.1",
+  "command": "node serve.mjs",
+  "source": {
+    "reference/app.js": "b3f753ec65eec91a9eda0175061bf581de0af9f4add364ba569a61e6102c4492",
+    "reference/check.cjs": "4a2860624d9b9198056e337c7a0849b7d0e9829210d05eb4d1f7eae4f3847bf8",
+    "reference/index.html": "987a97ac1e64c2b70708588176fe0b0340a7a9d43e8c5f97db3b58ff3d030d76",
+    "reference/ledger.js": "bd3c7fa52704b16daf04161312f5cd6f6a9d6b3dbc35e8ce8d114456f4441c30",
+    "reference/serve.mjs": "18f0bf6e2cc2e700e5099c915c0942b55348f157c832e54c9682411482466dbd",
+    "reference/snapshot.js": "8f06c6f606f2a66378db0baa6564c81d2e1a030cf1e728ba124438e87110780b",
+    "reference/style.css": "c9820eb93a4c4b92a6a16d87d4edf2a8e2ee514ebfdf11e14a95a45f1f28670c",
+    "reference/设计记录.md": "9ecdd76beed0cf071600a2d6c6635d1a2b78c83e4c16468cd9d0de954f4a8646",
+    "inputs/market.json": "c7cc803863f6b2c2ca35e7892227ea85f5de09b4d9ba81761605672ccd56e461",
+    "inputs/字段.md": "01e0f03950497ad163cb2b86bd23ce6067152352fab64d4ea9fe932897161c79"
+  },
+  "errors": [],
+  "network": [
+    [
+      "/",
+      200
+    ],
+    [
+      "/style.css",
+      200
+    ],
+    [
+      "/snapshot.js",
+      200
+    ],
+    [
+      "/ledger.js",
+      200
+    ],
+    [
+      "/app.js",
+      200
+    ],
+    [
+      "/market.json",
+      200
+    ],
+    [
+      "file:reference/index.html",
+      200
+    ],
+    [
+      "file:reference/style.css",
+      200
+    ],
+    [
+      "file:reference/snapshot.js",
+      200
+    ],
+    [
+      "file:reference/ledger.js",
+      200
+    ],
+    [
+      "file:reference/app.js",
+      200
+    ]
+  ],
+  "observations": {
+    "opening": [
+      151904,
+      17391,
+      134513,
+      53001
+    ],
+    "before": [
+      10000,
+      -1000,
+      9000,
+      0,
+      9000,
+      -4760,
+      -180,
+      4060
+    ],
+    "after replay": [
+      10000,
+      -1000,
+      9000,
+      -3600,
+      5400,
+      -2760,
+      -108,
+      2532
+    ],
+    "negative control": {
+      "expected": 5300,
+      "actual": 5400,
+      "verdict": "FAIL"
+    },
+    "penny": [
+      "0.01",
+      "0.00",
+      "0.00"
+    ],
+    "returns only": [
+      0,
+      0,
+      0,
+      -5863,
+      -5863,
+      3968,
+      118,
+      -1777
+    ]
+  },
+  "checks": [
+    "HTTP 200",
+    "initial totals",
+    "channel",
+    "before",
+    "keyboard refund",
+    "dedup",
+    "waterfall",
+    "reject wrong expected",
+    "JSON",
+    "atomic reject",
+    "unchanged",
+    "clear",
+    "restore",
+    "CSV",
+    "penny",
+    "sale empty",
+    "negative",
+    "invalid interval",
+    "site",
+    "390 no page overflow",
+    "mobile scroll",
+    "offline file",
+    "no JS errors"
+  ],
+  "core": "Negative control FAIL retro [ [ 'R-77', 1233, 15 ], [ 'R-01', 1232, 16 ], [ 'R-02', 1233, 15 ] ]\nPASS {\"a01\":{\"gross\":10000,\"disc\":1000,\"paid\":9000,\"refund\":3600,\"net\":5400,\"stock\":2760,\"fee\":108,\"margin\":2532},\"partial\":[0,1233,1232,1233],\"all\":{\"gross\":163700,\"disc\":11796,\"paid\":151904,\"refund\":17391,\"net\":134513,\"stock\":78544,\"fee\":2968,\"margin\":53001},\"day7\":{\"gross\":0,\"disc\":0,\"paid\":0,\"refund\":5863,\"net\":-5863,\"stock\":-3968,\"fee\":-118,\"margin\":-1777}}\n",
+  "exit_code": 0,
+  "chromium": "159.0.8154.113",
+  "status": "PASS",
+  "finished": "2026-12-28T21:17:18.594147+08:00"
+}

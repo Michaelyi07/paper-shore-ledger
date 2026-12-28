@@ -1,0 +1,12 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>纸岸书市 · 销售贡献分析</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+<header><div><svg width="36" height="32" viewBox="0 0 36 32" aria-hidden="true"><path fill="#e5c778" d="M1 1L16 8V31L1 24ZM20 8L35 1V24L20 31Z"/><path stroke="white" fill="none" d="M6 1L18 6L30 1"/></svg>纸岸书市 <small>巡回经营账本</small><span>春季巡展　/　2026</span></div></header>
+<main><div class="row"><div><h1>销售贡献分析</h1><div id="sub"></div></div><div><button id="reset">重置账本</button> <button class="dark" id="take">＋ 导入退款</button></div></div>
+<section id="filters"><label>日期口径<select id="basis"><option value="day">销售日</option><option value="actual">退款日</option></select></label><label>起始日<input type="date" id="start"></label><label>截止日<input type="date" id="end"></label><label>站点<select id="site"></select></label><label>渠道<select id="channel"></select></label><label>订单<select id="order"></select></label><button id="clear">清空筛选</button><button id="undo" disabled>恢复筛选</button></section>
+<div id="notice" role="status"></div>
+<div id="cards"></div>
+<div class="plots"><section><div class="row"><h2>销售贡献瀑布</h2><small>＋ 增加　 − 扣减　 ▰ 总计</small></div><div class="scroller" tabindex="0" aria-label="瀑布图，可水平滚动"><div id="chart"></div></div></section>
+<section><div class="row"><h2>渠道贡献</h2><small>选择以查看明细</small></div><div id="bars"></div><div id="note"></div></section></div>
+<section><div class="row"><h2>账行明细 <small id="count"></small></h2><button id="csv">导出 CSV ↓</button></div><p>点订单号下钻 · 金额单位为元 · 退货行按冲销列示</p><div class="scroller" tabindex="0" aria-label="流水明细"><table><caption>本次筛选内的销售与退货</caption><thead></thead><tbody></tbody><tfoot></tfoot></table></div></section>
+<footer>纸岸　/　模拟经营数据　·　净销售 − 进货成本 − 渠道费用 = 销售贡献</footer></main>
+<dialog aria-labelledby="title"><div class="row"><h2 id="title">导入退款批次</h2><button id="close">关闭</button></div><p>预填待入账的退货单，可替换为 JSON 数组。整批校验后记账。</p><textarea id="raw" rows="11" aria-label="退款 JSON"></textarea><div id="err" role="alert"></div><button id="commit" class="dark">确认导入</button></dialog>
+<script src="snapshot.js"></script><script src="ledger.js"></script><script src="app.js"></script></html>
